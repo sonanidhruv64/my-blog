@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My Blog - Stories & Ideas</title>
+      <style>
+                * {
+                              margin: 0;
+                              padding: 0;
+                              box-sizing: border-box;
+                }
+
+                body {
+                              font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                              line-height: 1.6;
+                              color: #333;
+                              background-color: #f4f4f4;
+                }
+
+                header {
+                              background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                              color: white;
+                              padding: 2rem 0;
+                              text-align: center;
+                              box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+                }
+
+                header h1 {
+                              font-size: 2.5rem;
+                              margin-bottom: 0.5rem;
+                }
+
+                header p {
+                              font-size: 1.1rem;
+                              opacity: 0.9;
+                }
+
+                nav {
+                              background: #333;
+                              padding: 1rem 0;
+                              text-align: center;
+                              position: sticky;
+                              top: 0;
+                              z-index: 100;
+                }
+
+                nav a {
+                              color: white;
+                              text-decoration: none;
+                              padding: 0 1.5rem;
+                              display: inline-block;
+                              transition: background 0.3s;
+                }
+
+                nav a:hover {
+                              background: #667eea;
+                }
+
+                .container {
+                              max-width: 900px;
+                              margin: 3rem auto;
+                              padding: 0 2rem;
+                }
+
+                .blog-posts {
+                              display: grid;
+                              grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+                              gap: 2rem;
+                }
+
+                .post {
+                              background: white;
+                              padding: 2rem;
+                              border-radius: 8px;
+                              box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+                              transition: transform 0.3s, box-shadow 0.3s;
+                }
+
+                .post:hover {
+                              transform: translateY(-5px);
+                              box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+                }
+
+                .post-date {
+                              color: #667eea;
+                              font-size: 0.9rem;
+                              font-weight: bold;
+                }
+
+                .post h2 {
+                              color: #333;
+                              margin: 1rem 0;
+                              font-size: 1.5rem;
+                }
+
+                .post p {
+                              color: #666;
+                              margin-bottom: 1rem;
+                }
+
+                .read-more {
+                              display: inline-block;
+                              color: #667eea;
+                              text-decoration: none;
+                              font-weight: bold;
+                              transition: color 0.3s;
+                }
+
+                .read-more:hover {
+                              color: #764ba2;
+                }
+
+                footer {
+                              background: #333;
+                              color: white;
+                              text-align: center;
+                              padding: 2rem;
+                              margin-top: 3rem;
+                }
+
+                footer p {
+                              margin: 0.5rem 0;
+                }
+
+                .social-links {
+                              margin-top: 1rem;
+                }
+
+                .social-links a {
+                              color: white;
+                              text-decoration: none;
+                              margin: 0 1rem;
+                              transition: color 0.3s;
+                }
+
+                .social-links a:hover {
+                              color: #667eea;
+                }
+            </style>
+  </head>
+  <body>
+        <header>
+                  <h1>My Blog</h1>
+                <p>Sharing stories, ideas, and insights</p>
+        </header>
+      
+      <nav>
+                <a href="#home">Home</a>a>
+                <a href="#about">About</a>a>
+                <a href="#posts">Blog</a>a>
+                <a href="#contact">Contact</a>a>
+      </nav>
+
+        <div class="container">
+                  <section id="posts" class="blog-posts">
+                                <article class="post">
+                                                  <span class="post-date">March 12, 2026</span>span>
+                                                  <h2>Getting Started with Web Development</h2>
+                                                  <p>Learn the fundamentals of web development and start building your first website. This beginner-friendly guide covers HTML, CSS, and JavaScript basics.</p>
+                                                  <a href="#" class="read-more">Read More →</a>a>
+                                </article>article>
+
+                                <article class="post">
+                                                  <span class="post-date">March 10, 2026</span>span>
+                                                  <h2>The Power of Clean Code</h2>
+                                                  <p>Clean code is essential for maintainability and collaboration. Discover best practices and principles that will improve your coding skills.</p>
+                                                  <a href="#" class="read-more">Read More →</a>a>
+                                </article>article>
+
+                                <article class="post">
+                                                  <span class="post-date">March 8, 2026</span>span>
+                                                  <h2>Deploying Your First App</h2>
+                                                  <p>Taking your application live can be intimidating. Here's a step-by-step guide to deploy your project using modern tools and platforms.</p>
+                                                  <a href="#" class="read-more">Read More →</a>a>
+                                </article>article>
+
+                                <article class="post">
+                                                  <span class="post-date">March 5, 2026</span>span>
+                                                  <h2>Understanding APIs</h2>
+                                                  <p>APIs are the backbone of modern web applications. Learn how to use and create APIs to power your projects.</p>
+                                                  <a href="#" class="read-more">Read More →</a>a>
+                                </article>article>
+
+                                <article class="post">
+                                                  <span class="post-date">March 1, 2026</span>span>
+                                                  <h2>CSS Grid vs Flexbox</h2>
+                                                  <p>Both CSS Grid and Flexbox are powerful layout tools. Understand when to use each one for optimal responsive design.</p>
+                                                  <a href="#" class="read-more">Read More →</a>a>
+                                </article>article>
+
+                                <article class="post">
+                                                  <span class="post-date">February 28, 2026</span>span>
+                                                  <h2>JavaScript Async/Await Explained</h2>
+                                                  <p>Master asynchronous programming in JavaScript using async/await syntax for cleaner and more readable code.</p>
+                                                  <a href="#" class="read-more">Read More →</a>a>
+                                </article>article>
+                  </section>section>
+        </div>div>
+
+        <footer>
+                  <p>&copy; 2026 My Blog. All rights reserved.</p>
+                <div class="social-links">
+                            <a href="#">Twitter</a>a>
+                            <a href="#">GitHub</a>a>
+                            <a href="#">LinkedIn</a>a>
+                </div>div>
+        </footer>
+  </body>
+</html>html></p>
+        </footer>
+      </nav></p></h1>
+        </header>
+  </body>
+      </style></title>
+  </head>
